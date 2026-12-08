@@ -78,3 +78,4 @@ date,close,rsi,macd_hist,regime,state,entry_signal
 2026-11-30,1970.0,70.3,7.8,up,FLAT,False
 2026-12-02,1895.5,54.9,2.6,up,FLAT,False
 2026-12-03,1900.5,55.7,0.7,up,FLAT,False
+2026-12-07,1915.0,57.0,-2.1,up,FLAT,False
